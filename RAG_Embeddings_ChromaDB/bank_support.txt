@@ -1,0 +1,202 @@
+SAMPLE BANK SUPPORT KNOWLEDGE BASE
+Fictional educational dataset for Indian banking. Not official bank policy.
+
+Category: Accounts
+Question: How do I open a savings account?
+Answer: Apply through the bank website or branch and complete identity and address verification.
+
+Category: Accounts
+Question: What is a current account?
+Answer: An account intended primarily for business transactions.
+
+Category: Accounts
+Question: What is the minimum balance?
+Answer: It depends on the account variant; check the applicable schedule of charges.
+
+Category: Accounts
+Question: How do I close my account?
+Answer: Submit an account closure request and settle outstanding dues.
+
+Category: Accounts
+Question: How do I add a nominee?
+Answer: Submit a nomination request through supported banking channels.
+
+Category: Accounts
+Question: How do I get a bank statement?
+Answer: Download it from internet or mobile banking or request it at a branch.
+
+Category: Accounts
+Question: How do I update my address?
+Answer: Submit an address update request with acceptable proof.
+
+Category: Accounts
+Question: How do I open a joint account?
+Answer: All applicants must complete the required verification and account application.
+
+Category: Cards
+Question: How do I block my debit card?
+Answer: Immediately use the card controls in mobile or internet banking, or contact the official bank support channel.
+
+Category: Cards
+Question: How do I reset my ATM PIN?
+Answer: Use the bank’s supported PIN reset service after authentication.
+
+Category: Cards
+Question: What if an ATM debits my account without dispensing cash?
+Answer: Report the transaction to the bank with its reference, date and amount.
+
+Category: Cards
+Question: How do I replace an expired card?
+Answer: Request a replacement through an official bank channel.
+
+Category: Cards
+Question: How do I change my card limit?
+Answer: Use card controls if available; limits are subject to bank policy.
+
+Category: Cards
+Question: What is a credit card minimum due?
+Answer: The minimum required payment shown on the statement; paying only this may incur interest.
+
+Category: Cards
+Question: How do I dispute a card transaction?
+Answer: Report the transaction promptly through the official dispute channel.
+
+Category: Cards
+Question: How do I enable international card usage?
+Answer: Use supported card controls and review applicable fees and limits.
+
+Category: Digital banking
+Question: How do I register for mobile banking?
+Answer: Install the official app and complete the bank’s registration and verification process.
+
+Category: Digital banking
+Question: How do I reset my internet banking password?
+Answer: Use the official forgot password option and complete verification.
+
+Category: Digital banking
+Question: What is UPI?
+Answer: Unified Payments Interface enables payments between supported accounts using payment identifiers.
+
+Category: Digital banking
+Question: What if my UPI payment fails but money is debited?
+Answer: Check transaction status and raise a dispute through the app or bank if unresolved.
+
+Category: Digital banking
+Question: How do I reset my UPI PIN?
+Answer: Use the reset PIN option in your UPI app and complete verification.
+
+Category: Digital banking
+Question: What is NEFT?
+Answer: An electronic funds transfer system in India.
+
+Category: Digital banking
+Question: What is RTGS?
+Answer: A real-time gross settlement system for eligible transfers.
+
+Category: Digital banking
+Question: What is IMPS?
+Answer: An immediate interbank electronic funds transfer service.
+
+Category: Digital banking
+Question: What is an IFSC code?
+Answer: A code identifying a bank branch for supported electronic transfers.
+
+Category: Digital banking
+Question: How do I add a beneficiary?
+Answer: Enter verified beneficiary details in the official banking app and complete authentication.
+
+Category: Loans
+Question: How do I apply for a personal loan?
+Answer: Submit an application with required identity, income and other eligibility documents.
+
+Category: Loans
+Question: What is EMI?
+Answer: Equated monthly instalment is a scheduled repayment amount comprising principal and interest.
+
+Category: Loans
+Question: What is a home loan?
+Answer: A loan used for eligible housing purposes, generally secured by property.
+
+Category: Loans
+Question: Can I prepay a loan?
+Answer: Prepayment depends on the loan agreement and applicable rules; ask for a payoff quote.
+
+Category: Loans
+Question: How do I get a loan statement?
+Answer: Request or download it through supported bank channels.
+
+Category: Loans
+Question: What affects loan eligibility?
+Answer: Income, existing debt, credit history and lender criteria may affect eligibility.
+
+Category: Deposits
+Question: What is a fixed deposit?
+Answer: A deposit held for an agreed tenure at an applicable interest rate.
+
+Category: Deposits
+Question: What is a recurring deposit?
+Answer: A deposit product involving regular contributions over a specified tenure.
+
+Category: Deposits
+Question: Can I withdraw a fixed deposit early?
+Answer: Subject to product terms; penalties or revised interest may apply.
+
+Category: Deposits
+Question: How do I renew a fixed deposit?
+Answer: Choose a maturity instruction or contact the bank before maturity.
+
+Category: Deposits
+Question: How do I get an interest certificate?
+Answer: Download or request it through official bank channels.
+
+Category: Security and complaints
+Question: What should I do if I suspect banking fraud?
+Answer: Contact the bank immediately using an official channel, secure affected accounts and report unauthorized transactions.
+
+Category: Security and complaints
+Question: Should I share my OTP with bank staff?
+Answer: No. Never share OTPs, PINs or passwords with anyone.
+
+Category: Security and complaints
+Question: How do I report phishing?
+Answer: Do not click suspicious links; report them through the bank’s official security channel.
+
+Category: Security and complaints
+Question: How do I raise a complaint?
+Answer: Use the official grievance channel and retain the complaint reference.
+
+Category: Security and complaints
+Question: How do I escalate an unresolved complaint?
+Answer: Follow the bank’s grievance escalation procedure and applicable regulator complaint process.
+
+Category: Security and complaints
+Question: What is KYC?
+Answer: Know Your Customer is the process of verifying customer identity and other required information.
+
+Category: Security and complaints
+Question: How do I update my registered mobile number?
+Answer: Use the bank’s approved mobile number update process and complete verification.
+
+Category: Cheques and services
+Question: How do I request a cheque book?
+Answer: Request one through supported mobile banking, internet banking or branch services.
+
+Category: Cheques and services
+Question: How do I stop a cheque payment?
+Answer: Submit a stop-payment request with the cheque details promptly.
+
+Category: Cheques and services
+Question: What is a cancelled cheque?
+Answer: A cheque marked cancelled, commonly used to verify account details.
+
+Category: Cheques and services
+Question: How do I obtain a balance certificate?
+Answer: Request a certificate through the branch or supported digital channel.
+
+Category: Cheques and services
+Question: How do I find bank charges?
+Answer: Refer to the current official schedule of charges.
+
+Category: Cheques and services
+Question: How do I contact customer support?
+Answer: Use contact details published on the official bank website or app.
