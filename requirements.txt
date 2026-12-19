@@ -1,0 +1,6 @@
+numpy
+ipywidgets
+sentence-transformers
+scikit-learn
+chromadb
+sarvamai
