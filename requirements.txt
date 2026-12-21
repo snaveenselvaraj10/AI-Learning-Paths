@@ -4,10 +4,10 @@ sentence-transformers
 scikit-learn
 chromadb
 sarvamai
-langchain-classic>=1.0,<2
-langchain-openai>=1.0,<2
-langchain-community>=0.4,<0.5
-langchain-huggingface>=1.0,<2
-langchain-chroma>=1.0,<2
-notebook>=7,<8
-ipykernel>=6,<8
+langchain-classic
+langchain-openai
+langchain-community
+langchain-huggingface
+langchain-chroma
+notebook
+ipykernel

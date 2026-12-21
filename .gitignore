@@ -227,3 +227,8 @@ chroma_db/
 chroma_db_beginner/
 
 .vscode
+RAG-ChromaDB-Langchain-Capstone/chroma_db_capstone/chroma.sqlite3
+RAG-ChromaDB-Langchain-Capstone/chroma_db_capstone/f1ba420f-9f48-4de7-b44e-22aea194c267/data_level0.bin
+RAG-ChromaDB-Langchain-Capstone/chroma_db_capstone/f1ba420f-9f48-4de7-b44e-22aea194c267/header.bin
+RAG-ChromaDB-Langchain-Capstone/chroma_db_capstone/f1ba420f-9f48-4de7-b44e-22aea194c267/length.bin
+RAG-ChromaDB-Langchain-Capstone/chroma_db_capstone/f1ba420f-9f48-4de7-b44e-22aea194c267/link_lists.bin
