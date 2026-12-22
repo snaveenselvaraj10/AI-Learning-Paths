@@ -11,3 +11,5 @@ langchain-huggingface
 langchain-chroma
 notebook
 ipykernel
+streamlit
+python-dotenv
