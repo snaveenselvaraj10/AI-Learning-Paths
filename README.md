@@ -58,7 +58,7 @@ AI-Learning-Paths/
 ├── Embedding/
 ├── RAG_Embeddings_ChromaDB/
 │
-└── banking_ai_app/
+└── LangChain-Capstone-Level/
     ├── app.py
     ├── rag.py
     ├── cli.py
